@@ -1,11 +1,12 @@
 # Publish @zepalang/sdk 0.3.0 — Smith steps
 
-Status 2026-12-24: npm account `zepa-lang` created, org `zepalang`
-(Free) created — https://www.npmjs.com/org/zepalang (@zepalang scope
-claimed). 2FA not enabled yet (npm offers security-key/passkey only,
-no authenticator QR; Smith chose publish first, 2FA later).
-Nothing published yet. Tests 12/12 (fake binary); real-`zepa`-binary
-integration test not done.
+Status 2026-12-31: 0.2.0 is published on npm as `@zepalang/sdk`
+(account `zepa-lang`, org `zepalang`); repo main is 0.3.0, pending
+publish. Reuse the existing token/secret setup from the 0.2.0 publish
+if still valid (steps 1–2 below are for a fresh/expired token). 2FA
+was not enabled at first publish (npm offers security-key/passkey
+only, no authenticator QR; Smith chose publish first, 2FA later).
+Tests 12/12 (fake binary); real-`zepa`-binary integration test not done.
 
 ## Smith steps (token — only he can do these; never send token in chat)
 1. npmjs.com signed in as `zepa-lang` → avatar → Access Tokens →
