@@ -1,8 +1,7 @@
 # Publish @zepalang/sdk 0.3.0 — Smith steps
 
-Status 2026-12-31: 0.2.0 is published on npm as `@zepalang/sdk`
-(account `zepa-lang`, org `zepalang`); repo main is 0.3.0, pending
-publish. Reuse the existing token/secret setup from the 0.2.0 publish
+Status 2026-12-31: 0.3.0 is published on npm as `@zepalang/sdk`
+(account `zepa-lang`, org `zepalang`); repo main matches. Reuse the existing token/secret setup from the 0.2.0 publish
 if still valid (steps 1–2 below are for a fresh/expired token). 2FA
 was not enabled at first publish (npm offers security-key/passkey
 only, no authenticator QR; Smith chose publish first, 2FA later).
