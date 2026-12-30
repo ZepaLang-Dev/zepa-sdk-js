@@ -40,6 +40,14 @@ export class ZepaClient {
   add(pkg: string, opts?: { cwd?: string }): Promise<RawResult>;
   remove(pkg: string, opts?: { cwd?: string }): Promise<RawResult>;
   clean(path?: string, opts?: { cwd?: string }): Promise<RawResult>;
+  pkgSearch(q: string, opts?: { cwd?: string }): Promise<RawResult>;
+  pkgInfo(name: string, opts?: { cwd?: string }): Promise<RawResult>;
+  pkgOutdated(path?: string, opts?: { cwd?: string }): Promise<RawResult>;
+  pkgUpdate(path?: string, opts?: { cwd?: string }): Promise<RawResult>;
+  pkgDoctor(path?: string, opts?: { cwd?: string }): Promise<RawResult>;
+  web(args?: string[], opts?: { cwd?: string }): Promise<RawResult>;
+  db(args?: string[], opts?: { cwd?: string }): Promise<RawResult>;
+  newProject(name: string, opts?: { cwd?: string }): Promise<RawResult>;
   version(opts?: { cwd?: string }): Promise<string>;
 }
 export default ZepaClient;

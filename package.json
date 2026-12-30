@@ -44,7 +44,7 @@
   },
   "type": "module",
   "types": "src/index.d.ts",
-  "version": "0.2.0",
+  "version": "0.3.0",
   "bugs": {
     "url": "https://github.com/ZepaLang-Dev/zepa-sdk-js/issues"
   },

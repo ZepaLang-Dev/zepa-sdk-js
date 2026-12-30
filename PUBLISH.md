@@ -1,4 +1,4 @@
-# Publish @zepalang/sdk 0.2.0 — Smith steps
+# Publish @zepalang/sdk 0.3.0 — Smith steps
 
 Status 2026-12-24: npm account `zepa-lang` created, org `zepalang`
 (Free) created — https://www.npmjs.com/org/zepalang (@zepalang scope
@@ -25,12 +25,12 @@ integration test not done.
    Workflow runs `npm test` first, then
    `npm publish --access public` with `NPM_TOKEN`.
 4. After publish: verify https://www.npmjs.com/package/@zepalang/sdk,
-   `npm install @zepalang/sdk` smoke test, tag v0.2.0 in repo.
+   `npm install @zepalang/sdk` smoke test, tag v0.3.0 in repo.
 5. Later: enable 2FA (security key / fingerprint passkey), save
    recovery codes in password manager; long-term switch to npm
    Trusted Publisher (OIDC) for this repo/workflow and delete token.
 
 Notes: scoped packages default restricted — publishConfig.access=public
-+ `--access public` fix that. Version 0.2.0 is permanent once
++ `--access public` fix that. Version 0.3.0 is permanent once
 published. If publish fails with 403/OTP, enable 2FA first and use a
 token with "bypass 2FA" only if npm offers it for granular tokens.

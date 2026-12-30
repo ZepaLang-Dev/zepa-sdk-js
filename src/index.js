@@ -148,6 +148,14 @@ export class ZepaClient {
   async add(pkg, opts) { return this.runRaw(["add", pkg], opts); }
   async remove(pkg, opts) { return this.runRaw(["remove", pkg], opts); }
   async clean(path = ".", opts) { return this.runRaw(["clean", path], opts); }
+  async pkgSearch(q, opts) { return this.runRaw(["pkg", "search", q], opts); }
+  async pkgInfo(name, opts) { return this.runRaw(["pkg", "info", name], opts); }
+  async pkgOutdated(path = ".", opts) { return this.runRaw(["pkg", "outdated", path], opts); }
+  async pkgUpdate(path = ".", opts) { return this.runRaw(["pkg", "update", path], opts); }
+  async pkgDoctor(path = ".", opts) { return this.runRaw(["pkg", "doctor", path], opts); }
+  async web(args = [], opts) { return this.runRaw(["web", ...args], opts); }
+  async db(args = [], opts) { return this.runRaw(["db", ...args], opts); }
+  async newProject(name, opts) { return this.runRaw(["new", name], opts); }
 
   async version(opts) {
     const { code, stdout, stderr } = await this.runRaw(["--version"], opts);
