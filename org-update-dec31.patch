@@ -1,0 +1,50 @@
+diff --git a/CHANGELOG.md b/CHANGELOG.md
+index e18b57b..6b26492 100644
+--- a/CHANGELOG.md
++++ b/CHANGELOG.md
+@@ -1,6 +1,6 @@
+ # Changelog
+ 
+-## 0.3.0 — Unreleased (pending publish, as of 2026-12-31)
++## 0.3.0 — 2026-12-31 (published on npm)
+ 
+ - Requires/downloads Zepa v2.14.0 (Linux + Windows; macOS pending).
+ - New CLI surface: pkg search/info/outdated/update/doctor, web, db, new.
+diff --git a/PUBLISH.md b/PUBLISH.md
+index ef5bdb9..7d16fec 100644
+--- a/PUBLISH.md
++++ b/PUBLISH.md
+@@ -1,8 +1,7 @@
+ # Publish @zepalang/sdk 0.3.0 — Smith steps
+ 
+-Status 2026-12-31: 0.2.0 is published on npm as `@zepalang/sdk`
+-(account `zepa-lang`, org `zepalang`); repo main is 0.3.0, pending
+-publish. Reuse the existing token/secret setup from the 0.2.0 publish
++Status 2026-12-31: 0.3.0 is published on npm as `@zepalang/sdk`
++(account `zepa-lang`, org `zepalang`); repo main matches. Reuse the existing token/secret setup from the 0.2.0 publish
+ if still valid (steps 1–2 below are for a fresh/expired token). 2FA
+ was not enabled at first publish (npm offers security-key/passkey
+ only, no authenticator QR; Smith chose publish first, 2FA later).
+diff --git a/README.md b/README.md
+index 798e9ee..8974a0b 100644
+--- a/README.md
++++ b/README.md
+@@ -4,7 +4,7 @@ Zero-dependency Node (>=18) SDK for the
+ [Zepa](https://zepalang-dev.github.io/Zepa-Docs/) programming language:
+ CLI client with structured JSON diagnostics + AI-agent tool SDK.
+ 
+-Status: repo main is v0.3.0, pending publish — npm latest is 0.2.0
++Status: v0.3.0 published on npm (2026-12-31); repo main matches.
+ (see Install). Requires a `zepa` binary on PATH (or pass
+ `{ binary }`) — download Zepa v2.14.0 from
+ https://github.com/hidecard/zepa/releases/tag/v2.14.0 or build from
+@@ -20,8 +20,7 @@ native `[permissions]` enforcement is a later increment.
+ npm install @zepalang/sdk
+ ```
+ 
+-That installs the published 0.2.0 today. Repo main is 0.3.0, pending
+-publish; the same command will get 0.3.0 once it lands.
++That installs the published 0.3.0 (live on npm since 2026-12-31).
+ 
+ ## CLI client
+ 
